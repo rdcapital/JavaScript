@@ -1,3 +1,5 @@
+// EXERCISE 1
+
 // String
 let a1 = "1"
 let a2 = "2"
@@ -34,6 +36,7 @@ console.log(a1,a2,a10,a11,a13,a14,a15,a17,a16,a18)
 
 
 
+// EXERCISE 2
 
 // Aritmetic Operations
 console.log(a1+a3-a4*a6/a7%a10)
